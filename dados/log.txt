@@ -9006,3 +9006,18 @@
 [03/12/2026 06:49:05] Erro no envio de alerta: invalid syntax (email_alerta.py, line 1)
 [03/12/2026 06:49:05] Leitura concluida
 [03/12/2026 06:49:05] ==================================================
+[03/12/2026 10:01:33] ==================================================
+[03/12/2026 10:01:33] Iniciando leitura automatica do hidrometro
+[03/12/2026 10:01:33] Ciclo: 2026-11-09 -> 2026-12-12
+[03/12/2026 10:01:33] Tentativa 1/4...
+[03/12/2026 10:01:33] Leitura capturada: 22483.94 m3
+[03/12/2026 10:01:33] Dias decorridos (fracao): 24.0844
+[03/12/2026 10:01:33] Media diaria: 69.36 m3/dia
+[03/12/2026 10:01:33] Salvo em: /home/runner/work/hidrometro-teste/hidrometro-teste/dados/historico.csv
+[03/12/2026 10:01:33] Consumo no ciclo: 1670.4 m3
+[03/12/2026 10:01:33] % do minimo: 77.3%
+[03/12/2026 10:01:33] Custo atual: R$ 27959.04
+[03/12/2026 10:01:33] Custo projecao: R$ 36234.23
+[03/12/2026 10:01:33] Erro no envio de alerta: invalid syntax (email_alerta.py, line 1)
+[03/12/2026 10:01:33] Leitura concluida
+[03/12/2026 10:01:33] ==================================================
