@@ -10816,3 +10816,18 @@
 [23/12/2026 00:14:16] Salvo em: /home/runner/work/hidrometro-teste/hidrometro-teste/dados/historico.csv
 [23/12/2026 00:14:16] Leitura concluida
 [23/12/2026 00:14:16] ==================================================
+[23/12/2026 08:12:12] ==================================================
+[23/12/2026 08:12:12] Iniciando leitura automatica do hidrometro
+[23/12/2026 08:12:12] Ciclo: 2026-12-12 -> 2027-01-14
+[23/12/2026 08:12:12] Tentativa 1/4...
+[23/12/2026 08:12:12] Leitura capturada: 23863.57 m3
+[23/12/2026 08:12:12] Dias decorridos (fracao): 11.0085
+[23/12/2026 08:12:12] Media diaria: 73.05 m3/dia
+[23/12/2026 08:12:12] Salvo em: /home/runner/work/hidrometro-teste/hidrometro-teste/dados/historico.csv
+[23/12/2026 08:12:12] Consumo no ciclo: 804.13 m3
+[23/12/2026 08:12:12] % do minimo: 37.2%
+[23/12/2026 08:12:12] Custo atual: R$ 27959.04
+[23/12/2026 08:12:12] Custo projecao: R$ 40206.73
+[23/12/2026 08:12:12] Erro no envio de alerta: invalid syntax (email_alerta.py, line 1)
+[23/12/2026 08:12:12] Leitura concluida
+[23/12/2026 08:12:12] ==================================================
